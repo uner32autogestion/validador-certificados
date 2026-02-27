@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Validador de Certificados</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+.header{
+    background:white;
+    padding:15px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header h2{
+    color:#1e88c8;
+    margin:0;
+}
+
+.container{
+    background:white;
+    width:90%;
+    max-width:600px;
+    margin:50px auto;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.estado{
+    background:#d4edda;
+    padding:20px;
+    border-radius:8px;
+    margin:25px 0;
+    font-size:18px;
+}
+
+button{
+    background:#1e88c8;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    margin:10px;
+}
+
+button:hover{
+    background:#1565a3;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h2>Validador de Certificados</h2>
+</div>
+
+<div class="container">
+    <h1>Certificado<br>Válido</h1>
+
+    <div class="estado">
+        El certificado es válido y está vigente
+    </div>
+
+    <button onclick="imprimirPDF()">Imprimir</button>
+</div>
+
+<script>
+function imprimirPDF(){
+    window.open("certificado.pdf", "_blank");
+}
+</script>
+
+</body>
+</html>
